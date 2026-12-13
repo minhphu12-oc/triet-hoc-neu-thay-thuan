@@ -101,7 +101,8 @@ export const DashboardView: React.FC<Props> = ({
   return (
     <div className="space-y-5">
       {/* Compact Hero Panel */}
-      <section className="rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 sm:p-7">
+      <section className="relative overflow-hidden rounded-3xl border border-[#F2BDCB]/70 dark:border-[#D98B99]/25 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xs p-6 sm:p-7 shadow-xs">
+        <div className="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#D98B99] via-[#F2C4B3] to-[#79C7D9]" />
         <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 dark:bg-teal-950 dark:text-teal-300">

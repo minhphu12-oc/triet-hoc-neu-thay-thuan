@@ -94,9 +94,9 @@ export const Layout: React.FC<Props> = ({
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen flex flex-col bg-transparent text-slate-900 dark:text-slate-100">
       {/* Sticky Minimal Top Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/95 dark:bg-slate-900/95 backdrop-blur">
+      <header className="sticky top-0 z-30 border-b border-[#F2BDCB]/55 dark:border-[#D98B99]/20 bg-white/85 dark:bg-[#1D1720]/85 backdrop-blur-md">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-15 py-2.5 flex items-center justify-between gap-3">
           {/* Left: Prominent Mục lục Button + Breadcrumb */}
           <div className="flex items-center gap-2.5 sm:gap-3 min-w-0">
