@@ -2,7 +2,7 @@
 
 [![Live Demo on Vercel](https://img.shields.io/badge/🌐_Mở_Web_Ôn_Tập_Trực_Tiếp-Vercel_Live-0d9488?style=for-the-badge)](https://triet-hoc-neu-thay-thuan.vercel.app)
 [![NEU Course](https://img.shields.io/badge/NEU-LLNL1105-1e293b?style=for-the-badge)](https://triet-hoc-neu-thay-thuan.vercel.app)
-[![Question Bank](https://img.shields.io/badge/Ngân_Hàng-405_Câu_&_16_Tự_Luận-4f46e5?style=for-the-badge)](https://triet-hoc-neu-thay-thuan.vercel.app)
+[![Question Bank](https://img.shields.io/badge/Ngân_Hàng-405_Câu_&_22_Tự_Luận-4f46e5?style=for-the-badge)](https://triet-hoc-neu-thay-thuan.vercel.app)
 
 > 🔗 **Trải nghiệm & Ôn tập trực tiếp ngay tại đây:** **[https://triet-hoc-neu-thay-thuan.vercel.app](https://triet-hoc-neu-thay-thuan.vercel.app)**
 

@@ -90,7 +90,7 @@ export const DashboardView: React.FC<Props> = ({
     },
     {
       title: 'Ngân hàng Tự luận NEU',
-      subtitle: '16 chuyên đề trọng tâm dàn ý 4 phần + liên hệ kinh tế VN & AI',
+      subtitle: `${ESSAY_TOPICS.length} chuyên đề trọng tâm dàn ý 4 phần + trọn bộ câu tự luận thầy Thuân`,
       badge: `${ESSAY_TOPICS.length} đề`,
       icon: <FileText className="w-5 h-5 text-amber-600 dark:text-amber-400" />,
       accent: 'hover:border-amber-400 dark:hover:border-amber-700',

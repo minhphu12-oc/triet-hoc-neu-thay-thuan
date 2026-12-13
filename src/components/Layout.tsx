@@ -93,8 +93,82 @@ export const Layout: React.FC<Props> = ({
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
   };
 
+  const tabBgConfig: Record<
+    NavTab,
+    { image: string; pos: string; lightVeil: string; darkVeil: string }
+  > = {
+    dashboard: {
+      image: '/backgrounds/bg-pastel-waves.jpg',
+      pos: 'center center',
+      lightVeil:
+        'linear-gradient(135deg, rgba(253,246,248,0.52), rgba(242,196,179,0.28), rgba(121,199,217,0.22))',
+      darkVeil: 'rgba(22, 18, 23, 0.78)',
+    },
+    notebook: {
+      image: '/backgrounds/bg-ocean.jpg',
+      pos: 'center center',
+      lightVeil:
+        'linear-gradient(180deg, rgba(253,248,249,0.62), rgba(250,232,238,0.54))',
+      darkVeil: 'rgba(20, 18, 24, 0.82)',
+    },
+    practice: {
+      image: '/backgrounds/bg-pastel-waves.jpg',
+      pos: 'center bottom',
+      lightVeil:
+        'linear-gradient(135deg, rgba(254,245,243,0.60), rgba(242,189,203,0.34))',
+      darkVeil: 'rgba(24, 18, 23, 0.82)',
+    },
+    exam: {
+      image: '/backgrounds/bg-ocean.jpg',
+      pos: 'center top',
+      lightVeil:
+        'linear-gradient(180deg, rgba(244,247,250,0.68), rgba(253,248,249,0.62))',
+      darkVeil: 'rgba(18, 22, 29, 0.84)',
+    },
+    mistakes: {
+      image: '/backgrounds/bg-pastel-waves.jpg',
+      pos: 'center top',
+      lightVeil:
+        'linear-gradient(135deg, rgba(253,244,246,0.64), rgba(242,189,203,0.36))',
+      darkVeil: 'rgba(26, 17, 22, 0.84)',
+    },
+    bank: {
+      image: '/backgrounds/bg-ocean.jpg',
+      pos: 'center bottom',
+      lightVeil:
+        'linear-gradient(180deg, rgba(246,251,252,0.66), rgba(253,246,248,0.62))',
+      darkVeil: 'rgba(18, 23, 28, 0.84)',
+    },
+    essays: {
+      image: '/backgrounds/bg-pastel-waves.jpg',
+      pos: 'right center',
+      lightVeil:
+        'linear-gradient(135deg, rgba(254,247,245,0.62), rgba(242,196,179,0.34))',
+      darkVeil: 'rgba(24, 18, 22, 0.82)',
+    },
+  };
+
+  const activeBg = tabBgConfig[activeTab];
+
   return (
-    <div className="min-h-screen flex flex-col bg-transparent text-slate-900 dark:text-slate-100">
+    <div className="relative min-h-screen flex flex-col text-slate-900 dark:text-slate-100">
+      {/* Per-Section Dynamic Background Layer */}
+      <div
+        aria-hidden="true"
+        className="fixed inset-0 -z-20 bg-cover bg-no-repeat transition-all duration-500"
+        style={{
+          backgroundImage: `url('${activeBg.image}')`,
+          backgroundPosition: activeBg.pos,
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="fixed inset-0 -z-10 transition-all duration-500"
+        style={{
+          background: darkMode ? activeBg.darkVeil : activeBg.lightVeil,
+        }}
+      />
+
       {/* Sticky Minimal Top Bar */}
       <header className="sticky top-0 z-30 border-b border-[#F2BDCB]/55 dark:border-[#D98B99]/20 bg-white/85 dark:bg-[#1D1720]/85 backdrop-blur-md">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-15 py-2.5 flex items-center justify-between gap-3">

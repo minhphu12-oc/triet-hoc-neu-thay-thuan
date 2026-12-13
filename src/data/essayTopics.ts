@@ -867,5 +867,311 @@ export const ESSAY_TOPICS: EssayTopic[] = [
     scoringTips:
       'Nhớ liệt kê đủ đúng tên 5 biểu hiện tính độc lập tương đối của Ý thức xã hội và trích nguyên văn câu Luận cương 6 về Feuerbach của C.Mác về bản chất con người!',
   },
+  {
+    id: 'essay-17',
+    order: 17,
+    chapter: 'chuong-1',
+    chapterLabel: 'Chương 1',
+    lessonId: 'lesson-01',
+    title: 'Các hình thức lịch sử của Chủ nghĩa Duy vật — Vì sao CNDV Biện chứng là hình thức cao nhất?',
+    examFrequency: 'Rất hay thi',
+    prompt:
+      'Chủ nghĩa duy vật trong lịch sử triết học đã phát triển qua những hình thức cơ bản nào? Hình thức nào là hình thức phát triển cao nhất? Phân tích lý do vì sao.',
+    keyConcepts: [
+      {
+        term: 'Chủ nghĩa duy vật',
+        definition:
+          'Trường phái triết học giải quyết mặt thứ nhất vấn đề cơ bản của triết học theo hướng khẳng định vật chất có trước, sản sinh và quyết định ý thức.',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Ba hình thức lịch sử cơ bản của Chủ nghĩa duy vật',
+        points: [
+          'Chủ nghĩa duy vật chất phác (thời cổ đại): Xuất phát từ chính bản thân giới tự nhiên để giải thích thế giới (nước, lửa, không khí, ngũ hành, nguyên tử...), đúng về căn bản nhưng còn ngây thơ, trực quan, cảm tính và thiếu cơ sở khoa học thực nghiệm.',
+          'Chủ nghĩa duy vật siêu hình (thế kỷ XVII – XVIII): Chịu ảnh hưởng mạnh của cơ học cổ điển Newton; đóng góp lớn trong chống tôn giáo thần học nhưng nhìn thế giới như một cỗ máy cơ giới cô lập, tĩnh tại, đồng nhất vật chất với khối lượng và mắc hạn chế "duy vật nửa vời" (duy vật về tự nhiên nhưng duy tâm khi giải thích xã hội).',
+          'Chủ nghĩa duy vật biện chứng (từ giữa thế kỷ XIX): Do C.Mác và Ph.Ăngghen sáng lập, V.I. Lênin bảo vệ và phát triển trên nền tảng thành tựu khoa học hiện đại và thực tiễn cách mạng vô sản.',
+        ],
+      },
+      {
+        heading: '2. Vì sao Chủ nghĩa duy vật biện chứng là hình thức phát triển cao nhất?',
+        points: [
+          'Thứ nhất, khắc phục triệt để hạn chế trực quan ngây thơ của CNDV cổ đại và hạn chế máy móc, cô lập của CNDV siêu hình bằng việc thống nhất hữu cơ giữa chủ nghĩa duy vật với phép biện chứng.',
+          'Thứ hai, khắc phục hạn chế "duy vật nửa vời" khi sáng tạo ra Chủ nghĩa duy vật lịch sử — giải thích triệt để cả tự nhiên lẫn xã hội trên lập trường duy vật.',
+          'Thứ ba, gắn chặt lý luận khoa học với hoạt động thực tiễn cách mạng: không chỉ giải thích thế giới mà còn là công cụ cải tạo thế giới.',
+        ],
+      },
+    ],
+    methodology: [
+      'Xây dựng thế giới quan duy vật biện chứng gắn liền với thành tựu khoa học hiện đại; chống cả chủ nghĩa duy tâm lẫn lối tư duy siêu hình máy móc, bảo thủ.',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Vận dụng tư duy duy vật biện chứng giúp Việt Nam hoạch định chính sách kinh tế năng động, tôn trọng quy luật khách quan nhưng luôn điều chỉnh linh hoạt theo biến động chuỗi cung ứng toàn cầu.',
+      ],
+      neuStudent: [
+        'Sinh viên NEU tránh lối học thuộc lòng máy móc kiểu siêu hình; luôn gắn kiến thức kinh tế với biến đổi thực tế của thị trường và công nghệ.',
+      ],
+    },
+    scoringTips:
+      'Câu tủ mở đầu trong đề cương ôn tập của TS. Nguyễn Văn Thuân! Phải nêu đủ tên 3 hình thức và chốt đúng 3 luận điểm giải thích vì sao CNDV biện chứng cao nhất.',
+  },
+  {
+    id: 'essay-18',
+    order: 18,
+    chapter: 'chuong-2b',
+    chapterLabel: 'Chương 2B',
+    lessonId: 'lesson-07',
+    title: 'Có phải mọi mâu thuẫn đều là động lực phát triển? & Thay đổi lượng có dẫn ngay đến đổi chất?',
+    examFrequency: 'Rất hay thi',
+    prompt:
+      'Phân tích hai câu hỏi cốt lõi thường gặp trong đề thi thầy Nguyễn Văn Thuân: (1) Có phải mọi mâu thuẫn đều là nguồn gốc, động lực của sự phát triển không? Vì sao? (2) Sự thay đổi về lượng có dẫn ngay lập tức đến sự thay đổi về chất không? Vì sao?',
+    keyConcepts: [
+      {
+        term: 'Mâu thuẫn biện chứng vs Mâu thuẫn logic hình thức',
+        definition:
+          'Mâu thuẫn biện chứng là sự thống nhất và đấu tranh khách quan giữa các mặt đối lập vốn có bên trong sự vật. Mâu thuẫn logic hình thức là sự tiền hậu bất nhất, tự mâu thuẫn sai lầm trong suy luận tư duy chủ quan.',
+      },
+      {
+        term: 'Độ & Điểm nút',
+        definition:
+          'Độ là khoảng giới hạn mà ở đó lượng thay đổi chưa làm thay đổi căn bản về chất; chỉ khi tích lũy lượng vượt qua Điểm nút và thực hiện Bước nhảy thì chất mới thay đổi.',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Có phải MỌI mâu thuẫn đều là nguồn gốc, động lực của sự phát triển không?',
+        points: [
+          'Khẳng định: KHÔNG! Chỉ có MÂU THUẪN BIỆN CHỨNG (tồn tại khách quan trong sự vật và được giải quyết đúng quy luật thông qua đấu tranh giữa các mặt đối lập) mới là nguồn gốc, động lực của sự vận động và phát triển.',
+          'Ngược lại, mâu thuẫn logic hình thức (suy nghĩ rối loạn, nói trước đá sau) hoặc những mâu thuẫn xung đột vụn vặt mang tính phá hoại, không được giải quyết đúng cách không những không thúc đẩy mà còn kìm hãm, kéo lùi sự phát triển.',
+        ],
+      },
+      {
+        heading: '2. Sự thay đổi về lượng có dẫn NGAY đến sự thay đổi về chất không?',
+        points: [
+          'Khẳng định: KHÔNG! Bởi vì sự vật luôn tồn tại trong một khoảng giới hạn gọi là ĐỘ — chừng nào sự tăng/giảm về lượng vẫn nằm trong giới hạn Độ thì sự vật vẫn giữ nguyên chất cũ của nó.',
+          'Chỉ khi sự tích lũy về lượng đạt tới ĐIỂM NÚT và thực hiện thành công BƯỚC NHẢY thì sự thay đổi căn bản về chất mới diễn ra (VD: Nước tăng nhiệt độ từ 1°C đến 99°C vẫn ở trạng thái lỏng — chưa đổi chất; chỉ khi chạm điểm nút 100°C ở áp suất chuẩn mới chuyển sang thể khí).',
+        ],
+      },
+    ],
+    methodology: [
+      'Trong tư duy phải loại bỏ mâu thuẫn logic hình thức, đồng thời nhạy bén phát hiện và giải quyết đúng mâu thuẫn biện chứng bên trong sự vật.',
+      'Trong học tập và công việc phải kiên trì tích lũy đủ về lượng, tránh nóng vội đốt cháy giai đoạn (tả khuynh) hoặc chần chừ không dám bước nhảy khi đã tới điểm nút (hữu khuynh).',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Cạnh tranh lành mạnh giữa các doanh nghiệp trên thị trường (mâu thuẫn biện chứng được điều tiết bằng pháp luật) thúc đẩy đổi mới công nghệ; còn tranh chấp nội bộ tiêu cực hay chính sách chồng chéo mâu thuẫn nhau lại làm trì trệ sản xuất.',
+      ],
+      neuStudent: [
+        'Học ngoại ngữ hay ôn thi Triết học không thể chỉ học 1-2 buổi đã giỏi ngay (chưa vượt Độ); phải kiên trì tích lũy từ vựng, làm đề đều đặn đến Điểm nút mới bứt phá đạt điểm A+.',
+      ],
+    },
+    scoringTips:
+      'Đây là 2 câu hỏi xoáy kinh điển trong tài liệu ôn tập thầy Thuân (trang 4–6): mở đầu mỗi ý BẮT BUỘC khẳng định dứt khoát "KHÔNG" rồi mới giải thích lý do triết học!',
+  },
+  {
+    id: 'essay-19',
+    order: 19,
+    chapter: 'chuong-2b',
+    chapterLabel: 'Chương 2B',
+    lessonId: 'lesson-08',
+    title: 'Hai giai đoạn của Quá trình Nhận thức (Cảm tính & Lý tính) và Mối quan hệ biện chứng',
+    examFrequency: 'Trọng tâm',
+    prompt:
+      'Trình bày hai giai đoạn cơ bản của quá trình nhận thức theo lý luận nhận thức duy vật biện chứng (Nhận thức cảm tính và Nhận thức lý tính). Phân tích mối quan hệ biện chứng giữa chúng và ý nghĩa khắc phục chủ nghĩa duy cảm, chủ nghĩa duy lý.',
+    keyConcepts: [
+      {
+        term: 'Nhận thức cảm tính (Trực quan sinh động)',
+        definition:
+          'Giai đoạn đầu tiên của nhận thức, phản ánh trực tiếp các thuộc tính bề ngoài của sự vật thông qua giác quan với 3 hình thức: Cảm giác → Tri giác → Biểu tượng.',
+      },
+      {
+        term: 'Nhận thức lý tính (Tư duy trừu tượng)',
+        definition:
+          'Giai đoạn nhận thức gián tiếp, khái quát bản chất và quy luật bên trong của sự vật thông qua 3 hình thức: Khái niệm → Phán đoán → Suy lý.',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Đặc điểm và ưu - nhược điểm của từng giai đoạn',
+        points: [
+          'Nhận thức cảm tính: Phong phú, sinh động, gắn trực tiếp với thực tiễn qua giác quan; nhưng hạn chế là chỉ dừng ở vẻ bề ngoài, chưa phân biệt được bản chất với hiện tượng hay giả tượng.',
+          'Nhận thức lý tính: Sâu sắc, vạch ra được bản chất, mối liên hệ tất yếu bên trong sự vật; nhưng hạn chế là có nguy cơ xa rời hiện thực nếu không được kiểm nghiệm lại bằng thực tiễn.',
+        ],
+      },
+      {
+        heading: '2. Mối quan hệ biện chứng giữa Cảm tính, Lý tính và Thực tiễn',
+        points: [
+          'Nhận thức cảm tính là cơ sở, nguồn cung cấp tài liệu trực tiếp không thể thiếu cho nhận thức lý tính; không có cảm tính thì tư duy trừu tượng trở nên trống rỗng.',
+          'Nhận thức lý tính định hướng, soi sáng và nâng tầm nhận thức cảm tính, giúp quan sát tinh tường và chính xác hơn.',
+          'Cả hai giai đoạn đều bắt nguồn từ Thực tiễn và cuối cùng phải quay trở về Thực tiễn để kiểm nghiệm chân lý, mở ra chu trình nhận thức mới cao hơn.',
+        ],
+      },
+    ],
+    methodology: [
+      'Phải kết hợp hài hòa giữa khảo sát thực tế cảm tính với phân tích khái quát lý luận; kiên quyết chống Chủ nghĩa duy cảm (tuyệt đối hóa cảm giác, coi nhẹ lý luận) và Chủ nghĩa duy lý (tuyệt đối hóa suy diễn trừu tượng xa rời thực tế).',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Hoạch định chính sách kinh tế vĩ mô phải kết hợp cả khảo sát thực địa đời sống người dân, doanh nghiệp (tài liệu cảm tính) lẫn phân tích mô hình kinh tế lượng, quy luật vĩ mô (nhận thức lý tính) rồi kiểm chứng qua hiệu quả thực thi.',
+      ],
+      neuStudent: [
+        'Khi làm nghiên cứu khoa học sinh viên (NCKH) tại NEU, cần vừa thu thập bộ dữ liệu khảo sát sơ cấp trung thực vừa áp dụng đúng khung lý thuyết và mô hình định lượng để rút ra kết luận khoa học.',
+      ],
+    },
+    scoringTips:
+      'Nhớ trình bày đúng thứ tự 3 hình thức của mỗi giai đoạn: Cảm giác → Tri giác → Biểu tượng (Cảm tính) và Khái niệm → Phán đoán → Suy lý (Lý tính); không bao giờ xếp nhầm Biểu tượng sang Lý tính!',
+  },
+  {
+    id: 'essay-20',
+    order: 20,
+    chapter: 'chuong-2b',
+    chapterLabel: 'Chương 2B',
+    lessonId: 'lesson-08',
+    title: 'Chân lý là gì? Bốn tính chất của Chân lý & Sự chuyển hóa giữa Chân lý và Sai lầm',
+    examFrequency: 'Rất hay thi',
+    prompt:
+      'Chân lý là gì? Phân tích các tính chất cơ bản của chân lý theo triết học Mác - Lênin. Từ đó lý giải câu hỏi: Chân lý và sai lầm có thể chuyển hóa cho nhau được không? Vì sao?',
+    keyConcepts: [
+      {
+        term: 'Chân lý',
+        definition:
+          'Là tri thức phù hợp với hiện thực khách quan mà nó phản ánh và đã được thực tiễn kiểm nghiệm chứng minh là đúng.',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Bốn tính chất cơ bản của Chân lý',
+        points: [
+          'Tính khách quan: Nội dung của chân lý phản ánh hiện thực khách quan, không phụ thuộc vào ý muốn chủ quan hay lợi ích cá nhân của con người.',
+          'Tính tương đối và Tính tuyệt đối: Chân lý tương đối là tri thức phản ánh đúng nhưng chưa hoàn toàn đầy đủ trong giới hạn lịch sử nhất định; Chân lý tuyệt đối là tri thức phản ánh đầy đủ, toàn diện hiện thực (là tổng số vô hạn các chân lý tương đối).',
+          'Tính cụ thể: Mọi chân lý đều gắn với những điều kiện không gian, thời gian và mối liên hệ xác định ("Không có chân lý trừu tượng, chân lý luôn luôn là cụ thể").',
+        ],
+      },
+      {
+        heading: '2. Chân lý và Sai lầm có thể chuyển hóa cho nhau không? Vì sao?',
+        points: [
+          'Khẳng định: CÓ! Trong những điều kiện nhất định, chân lý và sai lầm có thể chuyển hóa cho nhau — điều này bắt nguồn trực tiếp từ TÍNH CỤ THỂ và TÍNH TƯƠNG ĐỐI của chân lý.',
+          'Chân lý chuyển hóa thành sai lầm: Khi đem một chân lý đúng trong điều kiện, phạm vi giới hạn này áp dụng máy móc vượt ra ngoài giới hạn, không gian và thời gian của nó (VD: Cơ học cổ điển Newton là chân lý trong thế giới vĩ mô tốc độ chậm, nhưng trở thành sai lầm nếu áp dụng cho hạt vi mô chuyển động cận tốc độ ánh sáng; hay cơ chế bao cấp thời chiến là hợp lý khi có chiến tranh nhưng trở thành sai lầm kìm hãm trong thời bình).',
+          'Sai lầm chuyển hóa thành chân lý (theo nghĩa nhận thức vượt qua sai lầm): Qua thực tiễn kiểm nghiệm, con người phát hiện ra sai lầm, phân tích nguyên nhân để khắc phục, điều chỉnh và tiếp cận gần hơn tới chân lý khách quan ("Thất bại là mẹ thành công").',
+        ],
+      },
+    ],
+    methodology: [
+      'Tôn trọng sự thật khách quan, khiêm tốn học hỏi bổ sung tri thức mới; luôn vận dụng chân lý gắn liền với quan điểm lịch sử - cụ thể, tránh bệnh giáo điều tuyệt đối hóa chân lý cũ.',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Cơ chế kế hoạch hóa tập trung bao cấp từng phát huy tác dụng huy động tối đa nguồn lực phục vụ kháng chiến, nhưng khi đất nước hòa bình thống nhất lại bộc lộ sự bất cập; Đại hội VI (1986) đã kịp thời chuyển sang kinh tế thị trường định hướng XHCN.',
+      ],
+      neuStudent: [
+        'Một chiến lược marketing hay mô hình đầu tư từng rất thành công ở giai đoạn trước có thể trở nên lạc hậu khi hành vi người tiêu dùng Gen Z thay đổi; sinh viên kinh tế cần liên tục cập nhật dữ liệu và thích ứng linh hoạt.',
+      ],
+    },
+    scoringTips:
+      'Câu cực kỳ đặc trưng ở trang 12 tài liệu thầy Thuân! Nhớ chốt rõ căn cứ cốt lõi của sự chuyển hóa chân lý ↔ sai lầm chính là TÍNH CỤ THỂ của chân lý!',
+  },
+  {
+    id: 'essay-21',
+    order: 21,
+    chapter: 'chuong-3',
+    chapterLabel: 'Chương 3',
+    lessonId: 'lesson-09',
+    title: 'Kết cấu Lực lượng Sản xuất & Vì sao Việt Nam xác định CNH, HĐH là nhiệm vụ hàng đầu?',
+    examFrequency: 'Rất hay thi',
+    prompt:
+      'Lực lượng sản xuất là gì? Trong các bộ phận của lực lượng sản xuất, bộ phận nào giữ vai trò quan trọng nhất và bộ phận nào cách mạng nhất? Từ đó lý giải vì sao ở Việt Nam phải xác định Công nghiệp hóa, Hiện đại hóa là nhiệm vụ trung tâm hàng đầu trong thời kỳ quá độ?',
+    keyConcepts: [
+      {
+        term: 'Lực lượng sản xuất (LLSX)',
+        definition:
+          'Sự kết hợp giữa Người lao động với Tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn làm biến đổi các đối tượng vật chất của giới tự nhiên theo nhu cầu của con người.',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Phân biệt rõ hai bộ phận then chốt trong Lực lượng sản xuất',
+        points: [
+          'Bộ phận QUAN TRỌNG NHẤT / QUYẾT ĐỊNH NHẤT: NGƯỜI LAO ĐỘNG — vì chính con người là chủ thể sáng tạo ra công cụ lao động, trực tiếp vận hành máy móc công nghệ và tích lũy tri thức, kỹ năng sáng tạo giá trị.',
+          'Bộ phận ĐỘNG NHẤT, CÁCH MẠNG NHẤT, KHOA HỌC NHẤT: CÔNG CỤ LAO ĐỘNG — vì nhu cầu nâng cao năng suất buộc con người liên tục cải tiến công cụ trước tiên; sự đổi mới công cụ kéo theo biến đổi kỹ năng lao động, phân công lao động và làm đổi mới cả phương thức sản xuất. Ngày nay KHOA HỌC đã trở thành LLSX trực tiếp.',
+        ],
+      },
+      {
+        heading: '2. Vì sao ở Việt Nam phải xác định Công nghiệp hóa, Hiện đại hóa là nhiệm vụ trung tâm hàng đầu?',
+        points: [
+          'Xuất phát từ quy luật QHSX phù hợp với trình độ phát triển của LLSX: muốn xây dựng thành công CNXH phải có cơ sở vật chất - kỹ thuật hiện đại, nền đại công nghiệp có năng suất lao động xã hội vượt trội.',
+          'Việt Nam quá độ lên CNXH từ một nước nông nghiệp lạc hậu, bỏ qua chế độ TBCN nên chưa trải qua giai đoạn phát triển đại công nghiệp cơ khí - hiện đại; trình độ công cụ lao động và nhân lực ban đầu còn thấp.',
+          'Đẩy mạnh CNH, HĐH gắn với kinh tế tri thức và chuyển đổi số chính là con đường tất yếu để nâng cấp đồng bộ cả Công cụ lao động hiện đại lẫn chất lượng Người lao động, tránh nguy cơ tụt hậu xa hơn về kinh tế và bảo vệ vững chắc độc lập chủ quyền.',
+        ],
+      },
+    ],
+    methodology: [
+      'Phải đầu tư song song hai mũi nhọn: phát triển giáo dục - đào tạo nâng cao chất lượng con người (nhân tố quyết định nhất) và đổi mới khoa học - công nghệ, thiết bị hiện đại (yếu tố cách mạng nhất).',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Việt Nam tập trung phát triển hạ tầng số, công nghiệp bán dẫn, năng lượng tái tạo, nông nghiệp công nghệ cao và đẩy mạnh đào tạo nhân lực STEM chất lượng cao để bứt phá khỏi bẫy thu nhập trung bình.',
+      ],
+      neuStudent: [
+        'Sinh viên NEU rèn luyện năng lực số, phân tích dữ liệu, ngoại ngữ và quản trị hiện đại để trở thành lực lượng lao động trình độ cao trực tiếp đóng góp vào tiến trình CNH, HĐH đất nước.',
+      ],
+    },
+    scoringTips:
+      'Gồm trọn bộ 3 câu tủ trang 14–18 của thầy Thuân! Luôn phân biệt rạch ròi: "Quan trọng nhất / Quyết định nhất = Người lao động" vs "Cách mạng nhất / Động nhất = Công cụ lao động".',
+  },
+  {
+    id: 'essay-22',
+    order: 22,
+    chapter: 'chuong-3',
+    chapterLabel: 'Chương 3',
+    lessonId: 'lesson-12',
+    title: 'Con người là gì? Phân tích Bản chất Con người theo Triết học Mác - Lênin',
+    examFrequency: 'Rất hay thi',
+    prompt:
+      'Trình bày quan điểm của triết học Mác - Lênin về khái niệm Con người (thực thể sinh học - xã hội) và phân tích luận điểm kinh điển của C.Mác: "Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội". Rút ra ý nghĩa thực tiễn đối với sinh viên NEU.',
+    keyConcepts: [
+      {
+        term: 'Con người',
+        definition:
+          'Là một thực thể sinh học - xã hội thống nhất; vừa là sản phẩm của tự nhiên và lịch sử, vừa là chủ thể tích cực sáng tạo ra lịch sử thông qua hoạt động lao động sản xuất.',
+      },
+      {
+        term: 'Bản chất con người (Luận cương 6 về Feuerbach)',
+        definition:
+          '"Bản chất con người không phải là một cái trừu tượng cố hữu của cá nhân riêng biệt. Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội."',
+      },
+    ],
+    coreAnalysis: [
+      {
+        heading: '1. Con người là thực thể thống nhất giữa mặt Sinh học và mặt Xã hội',
+        points: [
+          'Mặt sinh học là cơ sở, tiền đề tự nhiên tất yếu (cơ thể sống, bộ óc, nhu cầu ăn mặc ở, bản năng duy trì nòi giống).',
+          'Mặt xã hội là phương diện ĐẶC TRƯNG BẢN CHẤT phân biệt con người với súc vật — hình thành bắt đầu từ khi con người biết lao động sản xuất ra tư liệu sinh hoạt, giao tiếp bằng ngôn ngữ và sống trong các quan hệ xã hội.',
+        ],
+      },
+      {
+        heading: '2. Phân tích sâu luận điểm "Bản chất con người là tổng hòa những quan hệ xã hội"',
+        points: [
+          'Không có con người trừu tượng phi lịch sử: bản chất con người chỉ hình thành và bộc lộ trong những điều kiện lịch sử, chế độ kinh tế - xã hội cụ thể.',
+          'Từ "tổng hòa" biểu thị sự kết hợp hữu cơ, đan xen, tác động qua lại giữa mọi quan hệ xã hội (kinh tế, giai cấp, dân tộc, gia đình, bạn bè, văn hóa... trong đó quan hệ kinh tế - sản xuất giữ vai trò quyết định), chứ không phải phép cộng cơ học đơn giản.',
+          'Bản chất con người KHÔNG bất biến mà luôn vận động, phát triển cùng sự biến đổi của các quan hệ xã hội và nỗ lực tự hoàn thiện của chính chủ thể.',
+        ],
+      },
+    ],
+    methodology: [
+      'Muốn hiểu đúng và giải phóng, phát triển con người toàn diện phải gắn liền với việc cải tạo, xây dựng môi trường kinh tế - xã hội lành mạnh, công bằng và văn minh.',
+      'Chống quan điểm sinh vật hóa con người (quy mọi hành vi về gen/bản năng) lẫn quan điểm duy tâm trừu tượng tách con người khỏi hoàn cảnh xã hội.',
+    ],
+    practicalApplication: {
+      vietnamEconomy: [
+        'Đảng và Nhà nước đặt con người ở vị trí trung tâm, chủ thể và mục tiêu của chiến lược phát triển; chăm lo đồng bộ cả thể chất (y tế, an sinh) lẫn trí tuệ, đạo đức và cơ hội phát triển công bằng.',
+      ],
+      neuStudent: [
+        'Sinh viên NEU chủ động lựa chọn môi trường giao tiếp, câu lạc bộ học thuật, cộng đồng doanh nghiệp tích cực để mở rộng và nâng tầm các quan hệ xã hội của bản thân, đồng thời sống có trách nhiệm với gia đình và cộng đồng.',
+      ],
+    },
+    scoringTips:
+      'Câu kết thúc bộ đề cương 27 trang của thầy Thuân (trang 25–27). Nhớ nhấn mạnh hai chữ "TỔNG HÒA" (khác hoàn toàn "tổng cộng") và phân tích đủ cả 2 mặt sinh học – xã hội!',
+  },
 ];
 
