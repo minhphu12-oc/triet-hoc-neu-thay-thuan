@@ -139,7 +139,7 @@ export const Layout: React.FC<Props> = ({
       {isDashboard && <SnowfallOverlay enabled={snowEnabled} />}
 
       {/* Sticky Minimal Noel Top Bar */}
-      <header className="sticky top-0 z-30 border-b border-[#DFCEB9]/80 dark:border-[#535033]/50 bg-[#FFFDF9]/88 dark:bg-[#201D11]/88 backdrop-blur-md">
+      <header className="sticky top-0 z-30 border-b border-[#DFCEB9]/80 dark:border-[#535033]/50 bg-[#FFFDF9]/90 dark:bg-[#201D11]/90 backdrop-blur-md">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3 relative">
           {/* Left: Compact Mục lục Trigger + Home + Mini Tree + Breadcrumb */}
           <div className="flex items-center gap-2 sm:gap-2.5 min-w-0">
@@ -222,11 +222,11 @@ export const Layout: React.FC<Props> = ({
             </button>
           </div>
 
-          {/* COMPACT FLOATING TOC POPOVER (Never covers half the screen!) */}
+          {/* COMPACT FLOATING TOC POPOVER (Solid high-contrast cream/espresso surface) */}
           {tocOpen && (
             <div
               ref={popoverRef}
-              className="absolute left-4 sm:left-6 top-full mt-2 z-50 w-[290px] sm:w-[310px] max-h-[72vh] flex flex-col rounded-2xl border border-[#DFCEB9] dark:border-[#535033] bg-[#FFFDF9]/98 dark:bg-[#201D11]/98 backdrop-blur-xl shadow-2xl overflow-hidden"
+              className="absolute left-4 sm:left-6 top-full mt-2 z-50 w-[290px] sm:w-[310px] max-h-[72vh] flex flex-col rounded-2xl border border-[#DFCEB9] dark:border-[#535033] bg-[#FFFDF9] dark:bg-[#201D11] shadow-2xl overflow-hidden"
             >
               <div className="px-3.5 py-2.5 border-b border-[#DFCEB9]/70 dark:border-[#535033]/60 flex items-center justify-between bg-[#FAF6F0]/80 dark:bg-[#282416]">
                 <span className="text-xs font-bold tracking-wide text-[#535033] dark:text-[#DFCEB9] uppercase">

@@ -102,7 +102,7 @@ export const DashboardView: React.FC<Props> = ({
   return (
     <div className="space-y-5">
       {/* Cozy Noel Hero Panel with Swaying Tree & Hanging Ornaments */}
-      <section className="relative overflow-hidden rounded-3xl border border-[#DFCEB9] dark:border-[#535033] bg-[#FFFDF9]/92 dark:bg-[#201D11]/90 backdrop-blur-md p-6 sm:p-7 shadow-sm">
+      <section className="relative overflow-hidden rounded-3xl border border-[#DFCEB9] dark:border-[#535033] bg-[#FFFDF9]/85 dark:bg-[#201D11]/85 backdrop-blur-md p-6 sm:p-7 shadow-sm">
         {/* Festive Christmas Ribbon Bar */}
         <div className="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-[#B91C16] via-[#B28459] to-[#535033]" />
 
@@ -198,7 +198,7 @@ export const DashboardView: React.FC<Props> = ({
             key={card.title}
             type="button"
             onClick={card.onClick}
-            className={`group text-left rounded-2xl border border-[#DFCEB9]/90 dark:border-[#535033]/80 bg-[#FFFDF9]/92 dark:bg-[#201D11]/90 backdrop-blur-sm p-5 transition-all flex flex-col justify-between shadow-xs ${card.accent}`}
+            className={`group text-left rounded-2xl border border-[#DFCEB9]/90 dark:border-[#535033]/80 bg-[#FFFDF9]/85 dark:bg-[#201D11]/85 backdrop-blur-sm p-5 transition-all flex flex-col justify-between shadow-xs ${card.accent}`}
           >
             <div>
               <div className="flex items-center justify-between gap-2 mb-3">
