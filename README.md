@@ -68,7 +68,14 @@ npm run build
 
 ---
 
-## 🌐 Đường dẫn Truy cập
+## 🌐 Đường dẫn Truy cập & Tải Bộ PDF Đáp án
 
 - **Website Trực tiếp (Vercel)**: [https://triet-hoc-neu-thay-thuan.vercel.app](https://triet-hoc-neu-thay-thuan.vercel.app)
 - **Mã nguồn (GitHub)**: [https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan](https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan)
+
+### 📥 Tải trực tiếp Bộ File PDF Đáp án (In ấn / Ôn Offline)
+
+| Tài liệu PDF | Nội dung | Xem online (GitHub) | Tải về trực tiếp |
+| :--- | :--- | :---: | :---: |
+| **Đáp án 14 Câu Tự luận (Bản tím 2021)** | Trọn bộ 14 câu tự luận chuẩn Giáo trình Triết học không chuyên mới nhất (đủ 4 phần) | [Xem PDF](https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan/blob/main/downloads/Dap_An_Tu_Luan_Triet_Hoc_NEU_Thay_Thuan.pdf) | [Tải xuống (.pdf)](https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan/raw/main/downloads/Dap_An_Tu_Luan_Triet_Hoc_NEU_Thay_Thuan.pdf) |
+| **Đáp án 405 Câu Trắc nghiệm & Đúng/Sai** | 340 câu A/B/C/D Chương 1–3 + 65 câu Đúng/Sai thầy Thuân (kèm giải thích & bảng đáp án nhanh) | [Xem PDF](https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan/blob/main/downloads/Dap_An_Trac_Nghiem_Triet_Hoc_NEU_Thay_Thuan.pdf) | [Tải xuống (.pdf)](https://github.com/minhphu12-oc/triet-hoc-neu-thay-thuan/raw/main/downloads/Dap_An_Trac_Nghiem_Triet_Hoc_NEU_Thay_Thuan.pdf) |
