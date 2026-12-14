@@ -201,10 +201,10 @@ export function App() {
       case 'essays': {
         const essay = ESSAY_TOPICS.find((e) => e.id === selectedEssayId);
         return {
-          breadcrumbParent: 'Ngân hàng Tự luận',
+          breadcrumbParent: 'Tự luận (Bản tím 2021)',
           breadcrumbTitle: essay
-            ? `Đề ${String(essay.order).padStart(2, '0')}: ${essay.title}`
-            : '16 Chuyên đề Tự luận',
+            ? `Câu ${String(essay.order).padStart(2, '0')}: ${essay.title}`
+            : '14 Câu Tự luận Trọng tâm',
         };
       }
     }

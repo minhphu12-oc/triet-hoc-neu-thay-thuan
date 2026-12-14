@@ -4,29 +4,100 @@
 
 @layer base {
   html {
-    font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     scroll-behavior: smooth;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+
+  h1,
+  h2 {
+    font-family: 'Lora', Georgia, serif;
+    letter-spacing: -0.015em;
   }
 
   body {
-    background-color: #FDF8F9;
-    background-image:
-      radial-gradient(at 10% 0%, rgba(242, 189, 203, 0.28) 0px, transparent 48%),
-      radial-gradient(at 92% 6%, rgba(121, 199, 217, 0.2) 0px, transparent 44%),
-      radial-gradient(at 52% 100%, rgba(242, 196, 179, 0.22) 0px, transparent 50%);
-    background-attachment: fixed;
+    background-color: #FAF6F0;
   }
 
   .dark body {
-    background-color: #161217;
-    background-image:
-      radial-gradient(at 10% 0%, rgba(217, 139, 153, 0.14) 0px, transparent 45%),
-      radial-gradient(at 90% 8%, rgba(121, 199, 217, 0.1) 0px, transparent 42%),
-      radial-gradient(at 50% 100%, rgba(138, 166, 191, 0.1) 0px, transparent 48%);
+    background-color: #201D11;
   }
 }
 
-/* Custom pastel scrollbars */
+/* Noel Animations */
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: var(--snow-opacity, 0.85);
+  }
+  50% {
+    transform: translate3d(var(--snow-drift, 18px), 50vh, 0) rotate(180deg);
+  }
+  88% {
+    opacity: var(--snow-opacity, 0.85);
+  }
+  100% {
+    transform: translate3d(calc(var(--snow-drift, 18px) * -0.6), 108vh, 0) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes tree-sway {
+  0%,
+  100% {
+    transform: rotate(-3.2deg);
+  }
+  50% {
+    transform: rotate(3.2deg);
+  }
+}
+
+@keyframes bell-swing {
+  0%,
+  100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.18);
+  }
+}
+
+.animate-snowfall {
+  animation: snowfall var(--snow-duration, 11s) linear var(--snow-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+.animate-tree-sway {
+  transform-origin: bottom center;
+  animation: tree-sway 4.2s ease-in-out infinite;
+}
+
+.animate-bell-swing {
+  transform-origin: top center;
+  animation: bell-swing 3.4s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  transform-origin: center;
+  animation: twinkle 2.2s ease-in-out infinite;
+}
+
+/* Custom Noel warm scrollbar */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
@@ -37,10 +108,10 @@
 }
 
 ::-webkit-scrollbar-thumb {
-  background: rgba(217, 139, 153, 0.4);
+  background: rgba(178, 132, 89, 0.45);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(200, 115, 132, 0.65);
+  background: rgba(185, 28, 22, 0.65);
 }

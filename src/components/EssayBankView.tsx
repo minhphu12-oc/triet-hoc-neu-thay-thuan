@@ -59,18 +59,18 @@ export const EssayBankView: React.FC<Props> = ({
         >
           <ChevronLeft className="w-4 h-4" />
           <span>
-            {prevTopic ? `Đề ${String(prevTopic.order).padStart(2, '0')}` : 'Đầu danh sách'}
+            {prevTopic ? `Câu ${String(prevTopic.order).padStart(2, '0')}` : 'Đầu danh sách'}
           </span>
         </button>
 
         <button
           type="button"
           onClick={onOpenToc}
-          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800 text-indigo-800 dark:text-indigo-300 text-xs font-semibold hover:bg-indigo-100 transition-colors"
+          className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-[#FAF6F0] dark:bg-[#2B2718] border border-[#DFCEB9] dark:border-[#535033] text-[#535033] dark:text-[#DFCEB9] text-xs font-semibold hover:border-[#B28459] transition-colors"
         >
           <ListTree className="w-3.5 h-3.5" />
           <span>
-            Mục lục Tự luận (Đề {String(topic.order).padStart(2, '0')} / {ESSAY_TOPICS.length})
+            Mục lục Tự luận (Câu {String(topic.order).padStart(2, '0')} / {ESSAY_TOPICS.length})
           </span>
         </button>
 
@@ -81,7 +81,7 @@ export const EssayBankView: React.FC<Props> = ({
           className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-semibold disabled:opacity-35 transition-colors"
         >
           <span>
-            {nextTopic ? `Đề ${String(nextTopic.order).padStart(2, '0')}` : 'Cuối danh sách'}
+            {nextTopic ? `Câu ${String(nextTopic.order).padStart(2, '0')}` : 'Cuối danh sách'}
           </span>
           <ChevronRight className="w-4 h-4" />
         </button>
@@ -92,14 +92,14 @@ export const EssayBankView: React.FC<Props> = ({
         {/* Header */}
         <div className="pb-4 border-b border-slate-200/80 dark:border-slate-800 space-y-2">
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-teal-600 text-white">
-              ĐỀ TỰ LUẬN {String(topic.order).padStart(2, '0')}
+            <span className="text-xs font-mono font-bold px-2.5 py-0.5 rounded bg-[#B91C16] text-white">
+              CÂU TỰ LUẬN {String(topic.order).padStart(2, '0')}
             </span>
-            <span className="text-xs font-semibold px-2.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">
+            <span className="text-xs font-semibold px-2.5 py-0.5 rounded bg-[#FAF6F0] dark:bg-[#2E2A1A] border border-[#DFCEB9] dark:border-[#535033] text-[#535033] dark:text-[#DFCEB9]">
               {CHAPTER_SHORT_LABELS[topic.chapter]}
             </span>
-            <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300">
-              {topic.examFrequency}
+            <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-200">
+              Giáo trình bản tím 2021
             </span>
           </div>
           <h1 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white leading-snug">
